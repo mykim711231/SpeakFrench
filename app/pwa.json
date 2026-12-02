@@ -1,0 +1,12 @@
+{
+  "id": "SpeakFrench",
+  "name": "SpeakFrench",
+  "description": "프랑스어 회화 PWA",
+  "color": "#0055A4",
+  "publicUrl": "https://mykim711231.github.io/SpeakFrench/",
+  "basePath": "/SpeakFrench/",
+  "offlineFiles": [
+    "data/course.json"
+  ],
+  "githubOwner": "mykim711231"
+}
