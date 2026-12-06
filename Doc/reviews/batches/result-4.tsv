@@ -1,0 +1,22 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol5/vol5-12.md	23	번역	major	확인됨	vous 격식체 대화인데 한국어 번역에 "자네의" 반말 → "귀하의"로 수정	수정함
+Doc/Markdown/vol5/vol5-12.md	46	발음	minor	확인됨	alourdir IPA 'alouʁdiʁ': ou는 IPA /u/ 비표준 표기 → aluʁdiʁ	수정함
+Doc/Markdown/vol5/vol5-12.md	55	발음	minor	확인됨	relisons IPA 'ʁəlyzɔ̃' 모음 오류 (/y→/i): relire 어간 → ʁəlizɔ̃	수정함
+Doc/Markdown/vol5/vol5-13.md	19	발음	major	확인됨	Bien sûr IPA 초성 /m/ 오류 → /b/: mjɛ̃ → bjɛ̃	수정함
+Doc/Markdown/vol5/vol5-14.md	46	발음	minor	확인됨	retour IPA 대문자 Ʊ(영어 근접 모음) 사용 오류 → ʁətuʁ	수정함
+Doc/Markdown/vol5/vol5-15.md	52	발음	minor	확인됨	prochaines étapes 연음 'pʁɔʃɛnzetap' ‿ 표기 누락 — 코퍼스 내 불일치	기록만
+Doc/Markdown/vol5/vol5-16.md	16	발음	major	확인됨	n'est plus IPA 'nə ply': n'est=/nɛ/ 오류(ne만 표기) → nɛ ply	수정함
+Doc/Markdown/vol5/vol5-17.md	82	발음	minor	확인됨	redémarre IPA 'ʁəde maʁ' 공백 오타 — 단어 내 불필요한 공백 → ʁedemaʁ	수정함
+Doc/Markdown/vol5/vol5-18.md	55	발음	major	확인됨	baissé IPA 모음 오류 /bose/(o) → /bɛse/(ɛ): baisser 어간 모음 ai=/ɛ/	수정함
+Doc/Markdown/vol5/vol5-19.md	72	발음	major	확인됨	doit être IPA 'tʁɛ'(très 오인) → 'dwa t‿ɛtʁ': être=/ɛtʁ/ 전치 오류	수정함
+Doc/Markdown/vol5/vol5-20.md	22	발음	major	확인됨	nouveau(남성) IPA 'nuvɛl'(여성 nouvelle) → nuvo (ce nouveau projet)	수정함
+Doc/Markdown/vol5/vol5-20.md	65	발음	major	확인됨	nouveau(남성) IPA 'nuvɛl'(여성 nouvelle) 동일 오류 2번째 — replace_all로 일괄 수정	수정함
+Doc/Markdown/vol6/vol6-01.md	46	발음	minor	확인됨	discuter IPA 'diskyt e' 공백 오타 → diskyte	수정함
+Doc/Markdown/vol6/vol6-01.md	66	발음	minor	확인됨	discutée IPA 'diskyt e' 동일 공백 오타 → diskyte	수정함
+Doc/Markdown/vol6/vol6-02.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol6/vol6-03.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol6/vol6-04.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol6/vol6-05.md	55	발음	major	확인됨	écart IPA 자음 전치 오류 'ekʁa' → ekaʁ	수정함
+Doc/Markdown/vol6/vol6-06.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol6/vol6-07.md	49	발음	minor	확인됨	limité IPA 어말 모음 누락 'limit' → limite	수정함
+Doc/Markdown/vol6/vol6-08.md	16	발음	major	확인됨	facture IPA /y/ 누락 'faktʁ' → faktyʁ — 파일 전체 5곳 일괄 수정 (ln 16·43·67·87·99)	수정함

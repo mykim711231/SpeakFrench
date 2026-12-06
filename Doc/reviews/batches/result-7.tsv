@@ -1,0 +1,9 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol8/vol8-04.md	83	발음	major	확인됨	l'idée principale 예문 발음 IPA에 'uvf' 오타 → 'uvʁ' (ouvre의 올바른 IPA)	수정 완료: uvf → uvʁ
+Doc/Markdown/vol8/vol8-06.md	29	번역	minor	확인됨	semestre(6개월)를 '학기 말'로 번역 — 비즈니스 맥락에서는 '반기 말'이 더 자연스러움	미수정 (minor; 의미 오류 아님)
+Doc/Markdown/vol8/vol8-07.md	65	발음	major	확인됨	anticiper 표제어 IPA '/ɑ̃tisipə/' — -er 동사 무한형 어미는 /e/, /ə/ 아님	수정 완료: ɑ̃tisipə → ɑ̃tisipe
+Doc/Markdown/vol8/vol8-09.md	22	발음	major	확인됨	d'outil 발음 IPA 'duti'에 어말 /l/ 누락 — outil은 /util/로 어말 l 발음됨	수정 완료: duti → dutil
+Doc/Markdown/vol8/vol8-10.md	84	발음	major	확인됨	le rapport 예문 발음에 프랑스어 텍스트 'cle'가 IPA 위치에 삽입됨 — IPA는 /kle/	수정 완료: cle → kle
+Doc/Markdown/vol8/vol8-13.md	52	발음	major	확인됨	sur 발음 'suʁ' — 프랑스어 /u/는 IPA /y/ (전설 원순), /u/ 아님; surtout는 이미 'syʁtu'로 올바름	수정 완료: suʁ → syʁ
+Doc/Markdown/vol8/vol8-19.md	25	발음	major	확인됨	davantage 발음 'davaʁtɑʒ' — 'an'은 비음 /ɑ̃/이며 'aʁ'이 아님	수정 완료: davaʁtɑʒ → davɑ̃taʒ
+Doc/Markdown/vol8/vol8-20.md	86	발음	major	확인됨	l'équipe 발음 '/lekqip/' — 'q'는 IPA 유효 기호 아님; équipe = /ekip/	수정 완료: lekqip → lekip (표제어·예문 모두)

@@ -1,0 +1,38 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol4/vol4-15.md	22	IPA	minor	확인됨	`les clients` 앞 필수 연음 누락: `le kliɑ̃` → `le.z‿kliɑ̃`	수정함
+Doc/Markdown/vol4/vol4-15.md	28	IPA	minor	확인됨	`Avons-nous` 역문 필수 연음 누락: `avɔ̃ nu` → `avɔ̃.z‿nu`	수정함
+Doc/Markdown/vol4/vol4-15.md	58	IPA	major	확인됨	`vendredi` IPA 오류: `/vʁɑ̃di/` → `/vɑ̃dʁədi/` (음절 순서 역전)	수정함
+Doc/Markdown/vol4/vol4-15.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol4/vol4-16.md	25	IPA	minor	확인됨	`Dois-je apporter` 도치 후 `je` 뒤 spurious 연음: `ʒ‿apɔʁte` → `ʒ apɔʁte`	수정함
+Doc/Markdown/vol4/vol4-16.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol4/vol4-17.md	16	IPA	minor	확인됨	`déplacement` 비표준 장음 기호 `:` 제거: `deplaːsmɑ̃` → `deplasmɑ̃` (3곳 일괄)	수정함
+Doc/Markdown/vol4/vol4-17.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol4/vol4-18.md	43	IPA	minor	확인됨	`Avez-vous` 역문 필수 연음 누락: `ave vu` → `ave.z‿vu`	수정함
+Doc/Markdown/vol4/vol4-18.md	67	IPA	major	확인됨	`l'équipe` IPA 모음 오류: `lekɛp` → `lekip` (/ɛ/ → /i/)	수정함
+Doc/Markdown/vol4/vol4-18.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol4/vol4-19.md	25	IPA	major	확인됨	`l'équipe` IPA 모음 오류: `lekɛp` → `lekip` (4곳 일괄)	수정함
+Doc/Markdown/vol4/vol4-19.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol4/vol4-20.md	25	IPA	major	확인됨	`dix` 자음 앞 무성: `dis puʁ sɑ̃` → `di puʁ sɑ̃` (prévocalic 아닌 경우 s 묵음)	수정함
+Doc/Markdown/vol4/vol4-20.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-01.md	55	IPA	major	확인됨	`doit être` IPA 자음 순서 역전: `dwa tʁɛ` → `dwa.t‿ɛtʁ`	수정함
+Doc/Markdown/vol5/vol5-01.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-02.md	83	IPA	minor	확인됨	선언문 `va augmenter`에 spurious `-t-` 연음 삽입: `va t‿oɡmɑ̃te` → `va oɡmɑ̃te`	수정함
+Doc/Markdown/vol5/vol5-02.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-03.md	-	-	-	-	문제 없음	읽음
+Doc/Markdown/vol5/vol5-03.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-04.md	87	IPA	major	확인됨	`dossier` IPA 오류: `dose` → `dɔsje` (단어표 발음·예문 발음 2곳)	수정함
+Doc/Markdown/vol5/vol5-04.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-05.md	-	-	-	-	문제 없음	읽음
+Doc/Markdown/vol5/vol5-05.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-06.md	28	IPA	major	확인됨	`décalons` IPA 자음 오류: `dekasɔ̃` → `dekalɔ̃` (/s/ → /l/)	수정함
+Doc/Markdown/vol5/vol5-06.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-07.md	65	IPA	minor	미확인	`est hebdomadaire`: H 무성·유성 불분명, 연음 여부 전문가 확인 필요	보류(H 유성 여부 미확인)
+Doc/Markdown/vol5/vol5-07.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-08.md	-	-	-	-	문제 없음 (fyziɔne/fyzjɔne 표기 변이는 허용 범위)	읽음
+Doc/Markdown/vol5/vol5-08.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-09.md	81	IPA	major	확인됨	`titulaire` IPA 모음 오류: `titilɛʁ` → `titylɛʁ` (/i/ → /y/)	수정함
+Doc/Markdown/vol5/vol5-09.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-10.md	82	IPA	major	확인됨	`atteignons` 단어표 예문 IPA에서 `-ɔ̃` 어미 누락: `zatɛɲ` → `zatɛɲɔ̃`	수정함
+Doc/Markdown/vol5/vol5-10.md	-	완료	-	-	파일 검토 완료	읽음
+Doc/Markdown/vol5/vol5-11.md	49	IPA	major	확인됨	`unique` IPA 오류: `ynil` → `ynik` (/l/ → /k/, 2곳 일괄)	수정함
+Doc/Markdown/vol5/vol5-11.md	-	완료	-	-	파일 검토 완료	읽음
