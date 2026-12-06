@@ -10,7 +10,7 @@
   - vol3-11 / 기본 대화 1
 - 상태: draft
 
-### kilomètres | /ki.lɔ.mɛtʁ/
+### kilomètre | /ki.lɔ.mɛtʁ/
 - 품사: 명사
 - 뜻:
   1. 킬로미터
