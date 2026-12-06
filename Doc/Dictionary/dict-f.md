@@ -204,7 +204,7 @@
   - vol7-12 / 묶음 단어 1
 - 상태: draft
 
-### faire un retour | /fɛʁ œ̃ ʁətʊʁ/
+### faire un retour | /fɛʁ œ̃ ʁətuʁ/
 - 품사: 표현
 - 뜻:
   1. 피드백을 주다

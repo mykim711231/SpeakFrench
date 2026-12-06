@@ -1,0 +1,34 @@
+file	line	kind	severity	판정	summary	action
+vol3-01.md	83	발음	minor	확인됨	`est équipée` 예문 IPA `/ɛ tekipe/` — ‿ 연음 표시 누락; 발음 자음 정보는 전달됨	미수정(허용범위)
+vol3-01.md	97	발음	major	확인됨	`disponible` IPA `/dispunibl/` → `/dispɔnibl/`; 예문 IPA도 동일 오류	수정완료
+vol3-01.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-02.md	16	발음	major	확인됨	대화 IPA `demenʒmɑ̃` → `demenɑʒmɑ̃` — /a/ 모음 완전 누락	수정완료
+vol3-02.md	65-66	발음	major	확인됨	단어표 `déménager` `/demenʒe/` → `/demenɑʒe/`; `déménagement` `/demenʒmɑ̃/` → `/demenɑʒmɑ̃/`; 예문 IPA 포함	수정완료
+vol3-02.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-03.md	22	발음	major	확인됨	대화 IPA `dispunibl` → `dispɔnibl`	수정완료
+vol3-03.md	96	발음	major	확인됨	단어표 IPA `/dispunibl/` → `/dispɔnibl/`; 예문 IPA도 동일	수정완료
+vol3-03.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-04.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-05.md	57	발음	minor	확인됨	`êtes étudiant` 연음 ‿ 표시 누락 `/ɛt etydjɑ̃/` → `/ɛ t‿etydjɑ̃/`; 발음 자음은 전달됨	미수정(연음자음 표기됨)
+vol3-05.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-06.md	56	사실	major	미확인	`carte de résident` 5년/마이리 발급 — 프랑스 거주 카드 실제 10년·도청 발급; 대화 절차 불일치 가능성	미수정(전문가 확인 필요)
+vol3-06.md	-	완료	-	미확인	전체 읽음	완료(읽음)
+vol3-07.md	24	문법	major	확인됨	복수 bacs 한정 형용사 수 불일치: `bacs jaune, vert` → `bacs jaunes, verts` (marron 불변)	수정완료
+vol3-07.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-08.md	71	발음	minor	확인됨	예문 IPA `/la pan ʁ dyʁ...` — 불필요한 `/ʁ/` 삽입 → `/la pan dyʁ.../`	수정완료
+vol3-08.md	93	발음	major	확인됨	`tout de suite` IPA `/ʒy də sɥit/` → `/tu də sɥit/` — `tout` 발음 완전 오류	수정완료
+vol3-08.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-09.md	30	사실	minor	미확인	창문 수리 임대인 부담 단정 — Décret 87-712상 경미 수리는 임차인 부담; 구조적 결함이면 임대인 가능	미수정(맥락상 허용)
+vol3-09.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-10.md	71	발음	major	확인됨	`saluer` IPA `/saly/` → `/salɥe/`; 예문 `Saluez` `/saly e vɔ vwazɛ̃/` → `/salɥe vo vwazɛ̃/` (`vos`=/vo/)	수정완료
+vol3-10.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-11.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-12.md	-	완료	-	이상없음	전체 읽음; `teinturerie` /ʁʁ/ 이중 표기 허용범위	완료(읽음)
+vol3-13.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-14.md	72	발음	major	확인됨	`l'équipement` IPA `/lekəpmɑ̃/` → `/lekipmɑ̃/` (/ə/→/i/); 예문 stray `t‿` 삭제 (`moderne` 앞 연음 불가)	수정완료
+vol3-14.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-15.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+vol3-16.md	67	발음	major	확인됨	`dossier` IPA `/dose/` → `/dɔsje/` (-ier 활음 /j/ 누락); 예문 IPA도 동일	수정완료
+vol3-16.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+vol3-17.md	86	발음	major	확인됨	`dossier médical` IPA `/dose medikal/` → `/dɔsje medikal/`; 예문 IPA도 동일	수정완료
+vol3-17.md	-	완료	-	수정완료	전체 읽음	완료(읽음)

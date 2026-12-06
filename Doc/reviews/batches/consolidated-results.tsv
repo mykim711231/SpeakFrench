@@ -1,0 +1,208 @@
+batch	file	line	kind	severity	판정	summary	action
+0	Doc/Markdown/vol2/vol2-04.md	30	사실	minor	확인됨	EES 2025-10-12 출범·2026-04-10 완전 운영 확인됨, 본문 내용 정확	기록만
+0	Doc/Markdown/vol2/vol2-04.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-05.md	100	발음	blocker	확인됨	livrer 무한형 IPA /liveʁe/ → /livʁe/ (표제 IPA·예문 IPA 2곳 모두 수정)	수정함
+0	Doc/Markdown/vol2/vol2-05.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-06.md	24	사실	major	확인됨	RER B CDG 편도 "onze euros" → 2026년 1월 기준 €14로 인상(IDFM 공식), 본문 금액 오래됨	보류(금액·대사 변경은 편집자 결정)
+0	Doc/Markdown/vol2/vol2-06.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-07.md	65	발음	blocker	확인됨	"est ouverte" IPA에 /tuʁt/ 삽입 → /ɛ.t‿uvɛʁt/로 수정, "toute la nuit"의 /tut/는 유지	수정함
+0	Doc/Markdown/vol2/vol2-07.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-08.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-09.md	31	발음	blocker	확인됨	facturé IPA /faktʁe/ → /faktyʁe/ (/y/ 누락, 대화 발음 행)	수정함
+0	Doc/Markdown/vol2/vol2-09.md	68	발음	blocker	확인됨	facturé IPA /faktʁe/ → /faktyʁe/ (/y/ 누락, 단어표 예문 발음 행)	수정함
+0	Doc/Markdown/vol2/vol2-09.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-10.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-11.md	24	일관성	major	확인됨	Ligne 6 direction CdG에서 "jusqu'au terminus" — Bir-Hakeim(에펠탑)은 terminus 아님, 대화 맥락 오류	보류(대화 재구성 필요)
+0	Doc/Markdown/vol2/vol2-11.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-12.md	30	사실	minor	미확인	TGV Paris-Lyon 2등석 €45 — 변동 요금제라 단일 가격 제시 부적절, 미확인	기록만
+0	Doc/Markdown/vol2/vol2-12.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-13.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-14.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-15.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-16.md	49	발음	blocker	확인됨	annulons IPA /anyɔ̃/ → /anylɔ̃/ (/l/ 누락)	수정함
+0	Doc/Markdown/vol2/vol2-16.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-17.md	52,82,83	발음	blocker	확인됨	commissariat IPA /kɔmisʁja/ → /kɔmisaʁja/ (/a/ 누락, 대화·단어표 총 4곳 수정)	수정함
+0	Doc/Markdown/vol2/vol2-17.md	-	-	-	확인됨	검토 완료	완료(읽음)
+0	Doc/Markdown/vol2/vol2-18.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-19.md	-	-	-	확인됨	이상 없음	완료(읽음)
+0	Doc/Markdown/vol2/vol2-20.md	-	-	-	확인됨	이상 없음	완료(읽음)
+1	vol3-01.md	83	발음	minor	확인됨	`est équipée` 예문 IPA `/ɛ tekipe/` — ‿ 연음 표시 누락; 발음 자음 정보는 전달됨	미수정(허용범위)
+1	vol3-01.md	97	발음	major	확인됨	`disponible` IPA `/dispunibl/` → `/dispɔnibl/`; 예문 IPA도 동일 오류	수정완료
+1	vol3-01.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-02.md	16	발음	major	확인됨	대화 IPA `demenʒmɑ̃` → `demenɑʒmɑ̃` — /a/ 모음 완전 누락	수정완료
+1	vol3-02.md	65-66	발음	major	확인됨	단어표 `déménager` `/demenʒe/` → `/demenɑʒe/`; `déménagement` `/demenʒmɑ̃/` → `/demenɑʒmɑ̃/`; 예문 IPA 포함	수정완료
+1	vol3-02.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-03.md	22	발음	major	확인됨	대화 IPA `dispunibl` → `dispɔnibl`	수정완료
+1	vol3-03.md	96	발음	major	확인됨	단어표 IPA `/dispunibl/` → `/dispɔnibl/`; 예문 IPA도 동일	수정완료
+1	vol3-03.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-04.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-05.md	57	발음	minor	확인됨	`êtes étudiant` 연음 ‿ 표시 누락 `/ɛt etydjɑ̃/` → `/ɛ t‿etydjɑ̃/`; 발음 자음은 전달됨	미수정(연음자음 표기됨)
+1	vol3-05.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-06.md	56	사실	major	미확인	`carte de résident` 5년/마이리 발급 — 프랑스 거주 카드 실제 10년·도청 발급; 대화 절차 불일치 가능성	미수정(전문가 확인 필요)
+1	vol3-06.md	-	완료	-	미확인	전체 읽음	완료(읽음)
+1	vol3-07.md	24	문법	major	확인됨	복수 bacs 한정 형용사 수 불일치: `bacs jaune, vert` → `bacs jaunes, verts` (marron 불변)	수정완료
+1	vol3-07.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-08.md	71	발음	minor	확인됨	예문 IPA `/la pan ʁ dyʁ...` — 불필요한 `/ʁ/` 삽입 → `/la pan dyʁ.../`	수정완료
+1	vol3-08.md	93	발음	major	확인됨	`tout de suite` IPA `/ʒy də sɥit/` → `/tu də sɥit/` — `tout` 발음 완전 오류	수정완료
+1	vol3-08.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-09.md	30	사실	minor	미확인	창문 수리 임대인 부담 단정 — Décret 87-712상 경미 수리는 임차인 부담; 구조적 결함이면 임대인 가능	미수정(맥락상 허용)
+1	vol3-09.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-10.md	71	발음	major	확인됨	`saluer` IPA `/saly/` → `/salɥe/`; 예문 `Saluez` `/saly e vɔ vwazɛ̃/` → `/salɥe vo vwazɛ̃/` (`vos`=/vo/)	수정완료
+1	vol3-10.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-11.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-12.md	-	완료	-	이상없음	전체 읽음; `teinturerie` /ʁʁ/ 이중 표기 허용범위	완료(읽음)
+1	vol3-13.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-14.md	72	발음	major	확인됨	`l'équipement` IPA `/lekəpmɑ̃/` → `/lekipmɑ̃/` (/ə/→/i/); 예문 stray `t‿` 삭제 (`moderne` 앞 연음 불가)	수정완료
+1	vol3-14.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-15.md	-	완료	-	이상없음	전체 읽음	완료(읽음)
+1	vol3-16.md	67	발음	major	확인됨	`dossier` IPA `/dose/` → `/dɔsje/` (-ier 활음 /j/ 누락); 예문 IPA도 동일	수정완료
+1	vol3-16.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+1	vol3-17.md	86	발음	major	확인됨	`dossier médical` IPA `/dose medikal/` → `/dɔsje medikal/`; 예문 IPA도 동일	수정완료
+1	vol3-17.md	-	완료	-	수정완료	전체 읽음	완료(읽음)
+2	Doc/Markdown/vol3/vol3-18.md	46	발음	minor	확인됨	Avez-vous 도치 의문문 필수 연음 /z‿/ 누락: /ave vu/ → /ave z‿vu/	수정함
+2	Doc/Markdown/vol3/vol3-18.md	57	사실	minor	미확인	환불 5일 규정 — 판매자 자사 정책으로 서술되어 위법은 아니나, 소비자법 14일 환불 기한과 혼동될 소지 있음	기록만
+2	Doc/Markdown/vol3/vol3-19.md	28	발음	minor	확인됨	baisser IPA /bese/ → /bɛse/ (어간 모음 ai = /ɛ/)	수정함
+2	Doc/Markdown/vol3/vol3-19.md	96	발음	major	확인됨	discuter 예문 발음 /diskyɔ̃/ → /diskytɔ̃/ (/t/ 탈락 오류)	수정함
+2	Doc/Markdown/vol3/vol3-20.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-01.md	31	발음	minor	확인됨	l'équipe IPA /lekIp/ 대문자 I 오타 → /lekip/	수정함
+2	Doc/Markdown/vol4/vol4-01.md	80	발음	major	확인됨	disponible IPA /disipɔnbl/ 음절 전위 오류 → /dispɔnibl/	수정함
+2	Doc/Markdown/vol4/vol4-02.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-03.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-04.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-05.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-06.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-07.md	31	발음	minor	확인됨	l'équipe IPA /lekɣp/ 잘못된 유니코드 문자 ɣ(연구개 마찰음) → /lekip/	수정함
+2	Doc/Markdown/vol4/vol4-08.md	31,55	발음	minor	확인됨	retour IPA /ʁətʊʁ/ — /ʊ/는 영어 전용 기호, 프랑스어 표준은 /u/ (/ʁətuʁ/)	보류(vol4-08·09·10 반복 등장, 일관된 표기로 보여 일괄 수정 필요)
+2	Doc/Markdown/vol4/vol4-09.md	29,46	발음	minor	확인됨	retour IPA /ʁətʊʁ/ 동일 비표준 /ʊ/ 문제	보류(동일)
+2	Doc/Markdown/vol4/vol4-10.md	25	발음	major	확인됨	améliorer 대화 IPA /amejsɔʁe/ 완전 오류 → /ameljɔʁe/	수정함
+2	Doc/Markdown/vol4/vol4-10.md	68	발음	major	확인됨	améliorer 단어표 IPA /amejsɔʁe/ 완전 오류 → /ameljɔʁe/ (표제어·예문 발음 모두 수정)	수정함
+2	Doc/Markdown/vol4/vol4-11.md	22,25	발음	minor	확인됨	délai 대화 IPA /dele/ → /delɛ/ (어말 -ai = /ɛ/)	수정함
+2	Doc/Markdown/vol4/vol4-11.md	68	발음	minor	확인됨	délai 단어표 IPA /œ̃ dele/ → /œ̃ delɛ/ (동일)	수정함
+2	Doc/Markdown/vol4/vol4-12.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-13.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+2	Doc/Markdown/vol4/vol4-14.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+3	Doc/Markdown/vol4/vol4-15.md	22	IPA	minor	확인됨	`les clients` 앞 필수 연음 누락: `le kliɑ̃` → `le.z‿kliɑ̃`	수정함
+3	Doc/Markdown/vol4/vol4-15.md	28	IPA	minor	확인됨	`Avons-nous` 역문 필수 연음 누락: `avɔ̃ nu` → `avɔ̃.z‿nu`	수정함
+3	Doc/Markdown/vol4/vol4-15.md	58	IPA	major	확인됨	`vendredi` IPA 오류: `/vʁɑ̃di/` → `/vɑ̃dʁədi/` (음절 순서 역전)	수정함
+3	Doc/Markdown/vol4/vol4-15.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol4/vol4-16.md	25	IPA	minor	확인됨	`Dois-je apporter` 도치 후 `je` 뒤 spurious 연음: `ʒ‿apɔʁte` → `ʒ apɔʁte`	수정함
+3	Doc/Markdown/vol4/vol4-16.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol4/vol4-17.md	16	IPA	minor	확인됨	`déplacement` 비표준 장음 기호 `:` 제거: `deplaːsmɑ̃` → `deplasmɑ̃` (3곳 일괄)	수정함
+3	Doc/Markdown/vol4/vol4-17.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol4/vol4-18.md	43	IPA	minor	확인됨	`Avez-vous` 역문 필수 연음 누락: `ave vu` → `ave.z‿vu`	수정함
+3	Doc/Markdown/vol4/vol4-18.md	67	IPA	major	확인됨	`l'équipe` IPA 모음 오류: `lekɛp` → `lekip` (/ɛ/ → /i/)	수정함
+3	Doc/Markdown/vol4/vol4-18.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol4/vol4-19.md	25	IPA	major	확인됨	`l'équipe` IPA 모음 오류: `lekɛp` → `lekip` (4곳 일괄)	수정함
+3	Doc/Markdown/vol4/vol4-19.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol4/vol4-20.md	25	IPA	major	확인됨	`dix` 자음 앞 무성: `dis puʁ sɑ̃` → `di puʁ sɑ̃` (prévocalic 아닌 경우 s 묵음)	수정함
+3	Doc/Markdown/vol4/vol4-20.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-01.md	55	IPA	major	확인됨	`doit être` IPA 자음 순서 역전: `dwa tʁɛ` → `dwa.t‿ɛtʁ`	수정함
+3	Doc/Markdown/vol5/vol5-01.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-02.md	83	IPA	minor	확인됨	선언문 `va augmenter`에 spurious `-t-` 연음 삽입: `va t‿oɡmɑ̃te` → `va oɡmɑ̃te`	수정함
+3	Doc/Markdown/vol5/vol5-02.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-03.md	-	-	-	-	문제 없음	읽음
+3	Doc/Markdown/vol5/vol5-03.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-04.md	87	IPA	major	확인됨	`dossier` IPA 오류: `dose` → `dɔsje` (단어표 발음·예문 발음 2곳)	수정함
+3	Doc/Markdown/vol5/vol5-04.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-05.md	-	-	-	-	문제 없음	읽음
+3	Doc/Markdown/vol5/vol5-05.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-06.md	28	IPA	major	확인됨	`décalons` IPA 자음 오류: `dekasɔ̃` → `dekalɔ̃` (/s/ → /l/)	수정함
+3	Doc/Markdown/vol5/vol5-06.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-07.md	65	IPA	minor	미확인	`est hebdomadaire`: H 무성·유성 불분명, 연음 여부 전문가 확인 필요	보류(H 유성 여부 미확인)
+3	Doc/Markdown/vol5/vol5-07.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-08.md	-	-	-	-	문제 없음 (fyziɔne/fyzjɔne 표기 변이는 허용 범위)	읽음
+3	Doc/Markdown/vol5/vol5-08.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-09.md	81	IPA	major	확인됨	`titulaire` IPA 모음 오류: `titilɛʁ` → `titylɛʁ` (/i/ → /y/)	수정함
+3	Doc/Markdown/vol5/vol5-09.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-10.md	82	IPA	major	확인됨	`atteignons` 단어표 예문 IPA에서 `-ɔ̃` 어미 누락: `zatɛɲ` → `zatɛɲɔ̃`	수정함
+3	Doc/Markdown/vol5/vol5-10.md	-	완료	-	-	파일 검토 완료	읽음
+3	Doc/Markdown/vol5/vol5-11.md	49	IPA	major	확인됨	`unique` IPA 오류: `ynil` → `ynik` (/l/ → /k/, 2곳 일괄)	수정함
+3	Doc/Markdown/vol5/vol5-11.md	-	완료	-	-	파일 검토 완료	읽음
+4	Doc/Markdown/vol5/vol5-12.md	23	번역	major	확인됨	vous 격식체 대화인데 한국어 번역에 "자네의" 반말 → "귀하의"로 수정	수정함
+4	Doc/Markdown/vol5/vol5-12.md	46	발음	minor	확인됨	alourdir IPA 'alouʁdiʁ': ou는 IPA /u/ 비표준 표기 → aluʁdiʁ	수정함
+4	Doc/Markdown/vol5/vol5-12.md	55	발음	minor	확인됨	relisons IPA 'ʁəlyzɔ̃' 모음 오류 (/y→/i): relire 어간 → ʁəlizɔ̃	수정함
+4	Doc/Markdown/vol5/vol5-13.md	19	발음	major	확인됨	Bien sûr IPA 초성 /m/ 오류 → /b/: mjɛ̃ → bjɛ̃	수정함
+4	Doc/Markdown/vol5/vol5-14.md	46	발음	minor	확인됨	retour IPA 대문자 Ʊ(영어 근접 모음) 사용 오류 → ʁətuʁ	수정함
+4	Doc/Markdown/vol5/vol5-15.md	52	발음	minor	확인됨	prochaines étapes 연음 'pʁɔʃɛnzetap' ‿ 표기 누락 — 코퍼스 내 불일치	기록만
+4	Doc/Markdown/vol5/vol5-16.md	16	발음	major	확인됨	n'est plus IPA 'nə ply': n'est=/nɛ/ 오류(ne만 표기) → nɛ ply	수정함
+4	Doc/Markdown/vol5/vol5-17.md	82	발음	minor	확인됨	redémarre IPA 'ʁəde maʁ' 공백 오타 — 단어 내 불필요한 공백 → ʁedemaʁ	수정함
+4	Doc/Markdown/vol5/vol5-18.md	55	발음	major	확인됨	baissé IPA 모음 오류 /bose/(o) → /bɛse/(ɛ): baisser 어간 모음 ai=/ɛ/	수정함
+4	Doc/Markdown/vol5/vol5-19.md	72	발음	major	확인됨	doit être IPA 'tʁɛ'(très 오인) → 'dwa t‿ɛtʁ': être=/ɛtʁ/ 전치 오류	수정함
+4	Doc/Markdown/vol5/vol5-20.md	22	발음	major	확인됨	nouveau(남성) IPA 'nuvɛl'(여성 nouvelle) → nuvo (ce nouveau projet)	수정함
+4	Doc/Markdown/vol5/vol5-20.md	65	발음	major	확인됨	nouveau(남성) IPA 'nuvɛl'(여성 nouvelle) 동일 오류 2번째 — replace_all로 일괄 수정	수정함
+4	Doc/Markdown/vol6/vol6-01.md	46	발음	minor	확인됨	discuter IPA 'diskyt e' 공백 오타 → diskyte	수정함
+4	Doc/Markdown/vol6/vol6-01.md	66	발음	minor	확인됨	discutée IPA 'diskyt e' 동일 공백 오타 → diskyte	수정함
+4	Doc/Markdown/vol6/vol6-02.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+4	Doc/Markdown/vol6/vol6-03.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+4	Doc/Markdown/vol6/vol6-04.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+4	Doc/Markdown/vol6/vol6-05.md	55	발음	major	확인됨	écart IPA 자음 전치 오류 'ekʁa' → ekaʁ	수정함
+4	Doc/Markdown/vol6/vol6-06.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+4	Doc/Markdown/vol6/vol6-07.md	49	발음	minor	확인됨	limité IPA 어말 모음 누락 'limit' → limite	수정함
+4	Doc/Markdown/vol6/vol6-08.md	16	발음	major	확인됨	facture IPA /y/ 누락 'faktʁ' → faktyʁ — 파일 전체 5곳 일괄 수정 (ln 16·43·67·87·99)	수정함
+5	vol6-09.md	-	-	-	확인됨	오류 없음	완료(읽음)
+5	vol6-10.md	97	발음	minor	확인됨	renouveler 예문 IPA: "peut être" = /pø tʁ ə/ → /pø tɛtʁ/	수정함
+5	vol6-10.md	25	발음	minor	미확인	"vous accorder"의 연음 /vu zakɔʁde/ — 전문가 검증 필요	기록만
+5	vol6-11.md	16	발음	minor	확인됨	discuter IPA: /diskyt e/ → /diskyte/ (어미 분리 오류)	수정함
+5	vol6-11.md	52	발음	minor	확인됨	appliquer IPA: /aplik e/ → /aplike/ (어미 분리 오류)	수정함
+5	vol6-12.md	55	발음	minor	확인됨	procédure IPA: /pʁɔsedytʁ/ → /pʁɔsedyʁ/ (불필요한 /t/)	수정함
+5	vol6-13.md	5	번역	minor	확인됨	상황 설명 한국어: "business 관계" → "사업상 관계" (영어 혼용)	수정함
+5	vol6-13.md	86	발음	minor	확인됨	évaluons 예문 IPA: /zevallyɔ̃/ → /zevalyɔ̃/ (이중 /l/ 오류)	수정함
+5	vol6-14.md	-	-	-	-	배치 범위 외 파일	-
+5	vol6-15.md	5	번역	minor	확인됨	상황 설명 한국어: "business 관계" → "사업상 관계" (영어 혼용)	수정함
+5	vol6-15.md	55	발음	minor	확인됨	deuxième IPA: /dəzjɛm/ → /døzjɛm/ (/ə/→/ø/ 모음 오류)	수정함
+5	vol6-16.md	16	발음	minor	확인됨	discuter IPA: /diskytəʁ/ → /diskyte/ (어말 /ʁ/ 오류)	수정함
+5	vol6-17.md	-	-	-	확인됨	오류 없음	완료(읽음)
+5	vol6-18.md	93	발음	minor	확인됨	assumons 예문 IPA: /nu zaksymɔ̃/ → /nu zasymɔ̃/ (불필요한 /ak/)	수정함
+5	vol6-19.md	28	발음	major	확인됨	paiement IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+5	vol6-20.md	22	발음	major	확인됨	paiement IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+5	vol6-20.md	71	발음	major	확인됨	le délai 예문 IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+5	vol7-01.md	86	발음	major	확인됨	voyons IPA: /vwaɲ/ → /vwajɔ̃/ (/ɲ/→/jɔ̃/ 음소 오류)	수정함
+5	vol7-02.md	-	-	-	확인됨	오류 없음	완료(읽음)
+5	vol7-03.md	-	-	-	확인됨	오류 없음	완료(읽음)
+5	vol7-04.md	-	-	-	확인됨	오류 없음	완료(읽음)
+5	vol7-05.md	68	발음	major	확인됨	responsabilité IPA: /ʁɛspɑ̃sabilite/ → /ʁɛspɔ̃sabilite/ (/ɑ̃/→/ɔ̃/ 비음 오류)	수정함
+5	vol7-06.md	-	-	-	확인됨	오류 없음	완료(읽음)
+6	Doc/Markdown/vol7/vol7-07.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-08.md	19	발음	minor	확인됨	J'apprécie IPA /ʒapʁesj/ 말미 /j/ 여분 → /ʒapʁesi/	수정함
+6	Doc/Markdown/vol7/vol7-08.md	80	발음	minor	확인됨	son équipe IPA /sɔ̃ netkip/ 내 여분 /t/ → /sɔ̃ nekip/	수정함
+6	Doc/Markdown/vol7/vol7-09.md	28	발음	minor	확인됨	l'équipe IPA /lekup/ 모음 /u/→/i/ 오류 → /lekip/	수정함
+6	Doc/Markdown/vol7/vol7-10.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-11.md	70	발음	minor	확인됨	confidentialité IPA /tsja/ → /sja/ (/t/ 여분, 2회 수정)	수정함
+6	Doc/Markdown/vol7/vol7-12.md	67	발음	minor	확인됨	délai IPA /dele/ → /delɛ/ (-ai 표준 모음 오류, 2회 수정)	수정함
+6	Doc/Markdown/vol7/vol7-13.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-14.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-15.md	94	발음	minor	확인됨	se limiter IPA /liminte/ 내 /n/ 오타 → /limite/	수정함
+6	Doc/Markdown/vol7/vol7-16.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-17.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-18.md	25	발음	minor	확인됨	sincèrement IPA /sĩsɛʁmɑ̃/ 비표준 비모음 기호 /ĩ/→/ɛ̃/ 수정	수정함
+6	Doc/Markdown/vol7/vol7-18.md	71	발음	minor	확인됨	sincèrement IPA /sĩsɛʁmɑ̃/ 비표준 비모음 기호 /ĩ/→/ɛ̃/ (2회 추가 수정)	수정함
+6	Doc/Markdown/vol7/vol7-19.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol7/vol7-20.md	86	발음	minor	확인됨	désormais IPA /dezaʁmɛ/ 모음 /a/→/ɔ/ 오류 → /dezɔʁmɛ/	수정함
+6	Doc/Markdown/vol8/vol8-01.md	-	-	-	-	문제 없음	기록만
+6	Doc/Markdown/vol8/vol8-02.md	46	발음	minor	확인됨	Volontiers IPA /vɔlɑ̃tje/ 비모음 /ɑ̃/→/ɔ̃/ 오류 → /vɔlɔ̃tje/	수정함
+6	Doc/Markdown/vol8/vol8-03.md	28	발음	minor	확인됨	ont ouvert IPA /tuve/ → /tuvɛʁ/ 모음 불완전	수정함
+6	Doc/Markdown/vol7/vol7-07.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-08.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-09.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-10.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-11.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-12.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-13.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-14.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-15.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-16.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-17.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-18.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-19.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol7/vol7-20.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol8/vol8-01.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol8/vol8-02.md	-	상태	-	확인됨	완료(읽음)	-
+6	Doc/Markdown/vol8/vol8-03.md	-	상태	-	확인됨	완료(읽음)	-
+7	Doc/Markdown/vol8/vol8-04.md	83	발음	major	확인됨	l'idée principale 예문 발음 IPA에 'uvf' 오타 → 'uvʁ' (ouvre의 올바른 IPA)	수정 완료: uvf → uvʁ
+7	Doc/Markdown/vol8/vol8-06.md	29	번역	minor	확인됨	semestre(6개월)를 '학기 말'로 번역 — 비즈니스 맥락에서는 '반기 말'이 더 자연스러움	미수정 (minor; 의미 오류 아님)
+7	Doc/Markdown/vol8/vol8-07.md	65	발음	major	확인됨	anticiper 표제어 IPA '/ɑ̃tisipə/' — -er 동사 무한형 어미는 /e/, /ə/ 아님	수정 완료: ɑ̃tisipə → ɑ̃tisipe
+7	Doc/Markdown/vol8/vol8-09.md	22	발음	major	확인됨	d'outil 발음 IPA 'duti'에 어말 /l/ 누락 — outil은 /util/로 어말 l 발음됨	수정 완료: duti → dutil
+7	Doc/Markdown/vol8/vol8-10.md	84	발음	major	확인됨	le rapport 예문 발음에 프랑스어 텍스트 'cle'가 IPA 위치에 삽입됨 — IPA는 /kle/	수정 완료: cle → kle
+7	Doc/Markdown/vol8/vol8-13.md	52	발음	major	확인됨	sur 발음 'suʁ' — 프랑스어 /u/는 IPA /y/ (전설 원순), /u/ 아님; surtout는 이미 'syʁtu'로 올바름	수정 완료: suʁ → syʁ
+7	Doc/Markdown/vol8/vol8-19.md	25	발음	major	확인됨	davantage 발음 'davaʁtɑʒ' — 'an'은 비음 /ɑ̃/이며 'aʁ'이 아님	수정 완료: davaʁtɑʒ → davɑ̃taʒ
+7	Doc/Markdown/vol8/vol8-20.md	86	발음	major	확인됨	l'équipe 발음 '/lekqip/' — 'q'는 IPA 유효 기호 아님; équipe = /ekip/	수정 완료: lekqip → lekip (표제어·예문 모두)

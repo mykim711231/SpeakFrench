@@ -1,0 +1,37 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol7/vol7-07.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-08.md	19	발음	minor	확인됨	J'apprécie IPA /ʒapʁesj/ 말미 /j/ 여분 → /ʒapʁesi/	수정함
+Doc/Markdown/vol7/vol7-08.md	80	발음	minor	확인됨	son équipe IPA /sɔ̃ netkip/ 내 여분 /t/ → /sɔ̃ nekip/	수정함
+Doc/Markdown/vol7/vol7-09.md	28	발음	minor	확인됨	l'équipe IPA /lekup/ 모음 /u/→/i/ 오류 → /lekip/	수정함
+Doc/Markdown/vol7/vol7-10.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-11.md	70	발음	minor	확인됨	confidentialité IPA /tsja/ → /sja/ (/t/ 여분, 2회 수정)	수정함
+Doc/Markdown/vol7/vol7-12.md	67	발음	minor	확인됨	délai IPA /dele/ → /delɛ/ (-ai 표준 모음 오류, 2회 수정)	수정함
+Doc/Markdown/vol7/vol7-13.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-14.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-15.md	94	발음	minor	확인됨	se limiter IPA /liminte/ 내 /n/ 오타 → /limite/	수정함
+Doc/Markdown/vol7/vol7-16.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-17.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-18.md	25	발음	minor	확인됨	sincèrement IPA /sĩsɛʁmɑ̃/ 비표준 비모음 기호 /ĩ/→/ɛ̃/ 수정	수정함
+Doc/Markdown/vol7/vol7-18.md	71	발음	minor	확인됨	sincèrement IPA /sĩsɛʁmɑ̃/ 비표준 비모음 기호 /ĩ/→/ɛ̃/ (2회 추가 수정)	수정함
+Doc/Markdown/vol7/vol7-19.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol7/vol7-20.md	86	발음	minor	확인됨	désormais IPA /dezaʁmɛ/ 모음 /a/→/ɔ/ 오류 → /dezɔʁmɛ/	수정함
+Doc/Markdown/vol8/vol8-01.md	-	-	-	-	문제 없음	기록만
+Doc/Markdown/vol8/vol8-02.md	46	발음	minor	확인됨	Volontiers IPA /vɔlɑ̃tje/ 비모음 /ɑ̃/→/ɔ̃/ 오류 → /vɔlɔ̃tje/	수정함
+Doc/Markdown/vol8/vol8-03.md	28	발음	minor	확인됨	ont ouvert IPA /tuve/ → /tuvɛʁ/ 모음 불완전	수정함
+Doc/Markdown/vol7/vol7-07.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-08.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-09.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-10.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-11.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-12.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-13.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-14.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-15.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-16.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-17.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-18.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-19.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol7/vol7-20.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol8/vol8-01.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol8/vol8-02.md	-	상태	-	확인됨	완료(읽음)	-
+Doc/Markdown/vol8/vol8-03.md	-	상태	-	확인됨	완료(읽음)	-

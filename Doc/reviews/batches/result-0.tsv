@@ -1,0 +1,28 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol2/vol2-04.md	30	사실	minor	확인됨	EES 2025-10-12 출범·2026-04-10 완전 운영 확인됨, 본문 내용 정확	기록만
+Doc/Markdown/vol2/vol2-04.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-05.md	100	발음	blocker	확인됨	livrer 무한형 IPA /liveʁe/ → /livʁe/ (표제 IPA·예문 IPA 2곳 모두 수정)	수정함
+Doc/Markdown/vol2/vol2-05.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-06.md	24	사실	major	확인됨	RER B CDG 편도 "onze euros" → 2026년 1월 기준 €14로 인상(IDFM 공식), 본문 금액 오래됨	보류(금액·대사 변경은 편집자 결정)
+Doc/Markdown/vol2/vol2-06.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-07.md	65	발음	blocker	확인됨	"est ouverte" IPA에 /tuʁt/ 삽입 → /ɛ.t‿uvɛʁt/로 수정, "toute la nuit"의 /tut/는 유지	수정함
+Doc/Markdown/vol2/vol2-07.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-08.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-09.md	31	발음	blocker	확인됨	facturé IPA /faktʁe/ → /faktyʁe/ (/y/ 누락, 대화 발음 행)	수정함
+Doc/Markdown/vol2/vol2-09.md	68	발음	blocker	확인됨	facturé IPA /faktʁe/ → /faktyʁe/ (/y/ 누락, 단어표 예문 발음 행)	수정함
+Doc/Markdown/vol2/vol2-09.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-10.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-11.md	24	일관성	major	확인됨	Ligne 6 direction CdG에서 "jusqu'au terminus" — Bir-Hakeim(에펠탑)은 terminus 아님, 대화 맥락 오류	보류(대화 재구성 필요)
+Doc/Markdown/vol2/vol2-11.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-12.md	30	사실	minor	미확인	TGV Paris-Lyon 2등석 €45 — 변동 요금제라 단일 가격 제시 부적절, 미확인	기록만
+Doc/Markdown/vol2/vol2-12.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-13.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-14.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-15.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-16.md	49	발음	blocker	확인됨	annulons IPA /anyɔ̃/ → /anylɔ̃/ (/l/ 누락)	수정함
+Doc/Markdown/vol2/vol2-16.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-17.md	52,82,83	발음	blocker	확인됨	commissariat IPA /kɔmisʁja/ → /kɔmisaʁja/ (/a/ 누락, 대화·단어표 총 4곳 수정)	수정함
+Doc/Markdown/vol2/vol2-17.md	-	-	-	확인됨	검토 완료	완료(읽음)
+Doc/Markdown/vol2/vol2-18.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-19.md	-	-	-	확인됨	이상 없음	완료(읽음)
+Doc/Markdown/vol2/vol2-20.md	-	-	-	확인됨	이상 없음	완료(읽음)

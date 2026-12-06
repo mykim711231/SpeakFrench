@@ -1,0 +1,24 @@
+file	line	kind	severity	판정	summary	action
+vol6-09.md	-	-	-	확인됨	오류 없음	완료(읽음)
+vol6-10.md	97	발음	minor	확인됨	renouveler 예문 IPA: "peut être" = /pø tʁ ə/ → /pø tɛtʁ/	수정함
+vol6-10.md	25	발음	minor	미확인	"vous accorder"의 연음 /vu zakɔʁde/ — 전문가 검증 필요	기록만
+vol6-11.md	16	발음	minor	확인됨	discuter IPA: /diskyt e/ → /diskyte/ (어미 분리 오류)	수정함
+vol6-11.md	52	발음	minor	확인됨	appliquer IPA: /aplik e/ → /aplike/ (어미 분리 오류)	수정함
+vol6-12.md	55	발음	minor	확인됨	procédure IPA: /pʁɔsedytʁ/ → /pʁɔsedyʁ/ (불필요한 /t/)	수정함
+vol6-13.md	5	번역	minor	확인됨	상황 설명 한국어: "business 관계" → "사업상 관계" (영어 혼용)	수정함
+vol6-13.md	86	발음	minor	확인됨	évaluons 예문 IPA: /zevallyɔ̃/ → /zevalyɔ̃/ (이중 /l/ 오류)	수정함
+vol6-14.md	-	-	-	-	배치 범위 외 파일	-
+vol6-15.md	5	번역	minor	확인됨	상황 설명 한국어: "business 관계" → "사업상 관계" (영어 혼용)	수정함
+vol6-15.md	55	발음	minor	확인됨	deuxième IPA: /dəzjɛm/ → /døzjɛm/ (/ə/→/ø/ 모음 오류)	수정함
+vol6-16.md	16	발음	minor	확인됨	discuter IPA: /diskytəʁ/ → /diskyte/ (어말 /ʁ/ 오류)	수정함
+vol6-17.md	-	-	-	확인됨	오류 없음	완료(읽음)
+vol6-18.md	93	발음	minor	확인됨	assumons 예문 IPA: /nu zaksymɔ̃/ → /nu zasymɔ̃/ (불필요한 /ak/)	수정함
+vol6-19.md	28	발음	major	확인됨	paiement IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+vol6-20.md	22	발음	major	확인됨	paiement IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+vol6-20.md	71	발음	major	확인됨	le délai 예문 IPA: /pmɑ̃/ → /pɛmɑ̃/ (/ɛ/ 탈락)	수정함
+vol7-01.md	86	발음	major	확인됨	voyons IPA: /vwaɲ/ → /vwajɔ̃/ (/ɲ/→/jɔ̃/ 음소 오류)	수정함
+vol7-02.md	-	-	-	확인됨	오류 없음	완료(읽음)
+vol7-03.md	-	-	-	확인됨	오류 없음	완료(읽음)
+vol7-04.md	-	-	-	확인됨	오류 없음	완료(읽음)
+vol7-05.md	68	발음	major	확인됨	responsabilité IPA: /ʁɛspɑ̃sabilite/ → /ʁɛspɔ̃sabilite/ (/ɑ̃/→/ɔ̃/ 비음 오류)	수정함
+vol7-06.md	-	-	-	확인됨	오류 없음	완료(읽음)

@@ -1,0 +1,23 @@
+file	line	kind	severity	판정	summary	action
+Doc/Markdown/vol3/vol3-18.md	46	발음	minor	확인됨	Avez-vous 도치 의문문 필수 연음 /z‿/ 누락: /ave vu/ → /ave z‿vu/	수정함
+Doc/Markdown/vol3/vol3-18.md	57	사실	minor	미확인	환불 5일 규정 — 판매자 자사 정책으로 서술되어 위법은 아니나, 소비자법 14일 환불 기한과 혼동될 소지 있음	기록만
+Doc/Markdown/vol3/vol3-19.md	28	발음	minor	확인됨	baisser IPA /bese/ → /bɛse/ (어간 모음 ai = /ɛ/)	수정함
+Doc/Markdown/vol3/vol3-19.md	96	발음	major	확인됨	discuter 예문 발음 /diskyɔ̃/ → /diskytɔ̃/ (/t/ 탈락 오류)	수정함
+Doc/Markdown/vol3/vol3-20.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-01.md	31	발음	minor	확인됨	l'équipe IPA /lekIp/ 대문자 I 오타 → /lekip/	수정함
+Doc/Markdown/vol4/vol4-01.md	80	발음	major	확인됨	disponible IPA /disipɔnbl/ 음절 전위 오류 → /dispɔnibl/	수정함
+Doc/Markdown/vol4/vol4-02.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-03.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-04.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-05.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-06.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-07.md	31	발음	minor	확인됨	l'équipe IPA /lekɣp/ 잘못된 유니코드 문자 ɣ(연구개 마찰음) → /lekip/	수정함
+Doc/Markdown/vol4/vol4-08.md	31,55	발음	minor	확인됨	retour IPA /ʁətʊʁ/ — /ʊ/는 영어 전용 기호, 프랑스어 표준은 /u/ (/ʁətuʁ/)	보류(vol4-08·09·10 반복 등장, 일관된 표기로 보여 일괄 수정 필요)
+Doc/Markdown/vol4/vol4-09.md	29,46	발음	minor	확인됨	retour IPA /ʁətʊʁ/ 동일 비표준 /ʊ/ 문제	보류(동일)
+Doc/Markdown/vol4/vol4-10.md	25	발음	major	확인됨	améliorer 대화 IPA /amejsɔʁe/ 완전 오류 → /ameljɔʁe/	수정함
+Doc/Markdown/vol4/vol4-10.md	68	발음	major	확인됨	améliorer 단어표 IPA /amejsɔʁe/ 완전 오류 → /ameljɔʁe/ (표제어·예문 발음 모두 수정)	수정함
+Doc/Markdown/vol4/vol4-11.md	22,25	발음	minor	확인됨	délai 대화 IPA /dele/ → /delɛ/ (어말 -ai = /ɛ/)	수정함
+Doc/Markdown/vol4/vol4-11.md	68	발음	minor	확인됨	délai 단어표 IPA /œ̃ dele/ → /œ̃ delɛ/ (동일)	수정함
+Doc/Markdown/vol4/vol4-12.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-13.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
+Doc/Markdown/vol4/vol4-14.md	전체	완료(읽음)	-	확인됨	이상 없음	기록만
